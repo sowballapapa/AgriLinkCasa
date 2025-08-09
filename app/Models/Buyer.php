@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Buyer extends Model
 {
-    /** @use HasFactory<\Database\Factories\BuyerFactory> */
+    /** @use HasFactory<\public\database\factories\BuyerFactory> */
     use HasFactory;
 
     protected $fillable = [

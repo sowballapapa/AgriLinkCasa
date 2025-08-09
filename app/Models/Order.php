@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Order extends Model
 {
-    /** @use HasFactory<\Database\Factories\OrderFactory> */
+    /** @use HasFactory<\public\database\factories\OrderFactory> */
     use HasFactory;
     protected $fillable = [
         'order_number',

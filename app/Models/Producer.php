@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Producer extends Model
 {
-    /** @use HasFactory<\Database\Factories\ProducerFactory> */
+    /** @use HasFactory<\public\database\factories\ProducerFactory> */
     use HasFactory;
 
     protected $fillable = [

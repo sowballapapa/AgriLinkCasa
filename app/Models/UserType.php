@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class UserType extends Model
 {
-    /** @use HasFactory<\Database\Factories\UserTypeFactory> */
+    /** @use HasFactory<\public\database\factories\UserTypeFactory> */
     use HasFactory;
 
     protected $fillable = [

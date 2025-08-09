@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class CallOfTenders extends Model
 {
-    /** @use HasFactory<\Database\Factories\CallOfTendersFactory> */
+    /** @use HasFactory<\public\database\factories\CallOfTendersFactory> */
     use HasFactory;
 
     protected $fillable = [

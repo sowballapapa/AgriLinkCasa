@@ -21,7 +21,7 @@ return new class extends Migration
             $table->string('product_image')->nullable();
             $table->decimal('product_quantity_available', 10, 2);
             $table->string('product_quantity_unit');
-            $table->decimal('product_quantity_price_per_unit', 10, 2)->default(0);
+            $table->decimal('product_price_per_unit', 10, 2)->default(0);
             $table->date('product_harvest_date');
             $table->date('product_expiration_date');
             $table->string('product_gps_latitude')->nullable();

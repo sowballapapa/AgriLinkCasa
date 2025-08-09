@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class OrderStatus extends Model
 {
-    /** @use HasFactory<\Database\Factories\OrderStatusFactory> */
+    /** @use HasFactory<\public\database\factories\OrderStatusFactory> */
     use HasFactory;
 
     protected $fillable = [
